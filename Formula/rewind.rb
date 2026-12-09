@@ -1,25 +1,25 @@
 class Rewind < Formula
   desc "Deterministic concurrency testing and time-travel replay for JVM and Python"
   homepage "https://github.com/uhvesta/rewind"
-  version "0.1.5"
+  version "0.1.6"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/uhvesta/rewind/releases/download/v0.1.5/rewind-v0.1.5-darwin_arm64.tar.gz"
-      sha256 "fc9bb0df9f7278942fc2243425b38b4de95df12f077c23c0bc2539fce0e373f5"
+      url "https://github.com/uhvesta/rewind/releases/download/v0.1.6/rewind-v0.1.6-darwin_arm64.tar.gz"
+      sha256 "a95aa81d57d2eec1b271f52d41c0410b52ae47349bb2ed334e8b5a6fc8b2e623"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/uhvesta/rewind/releases/download/v0.1.5/rewind-v0.1.5-linux_arm64.tar.gz"
-      sha256 "a4db920b4a38b4be735932a74d731b5d2c348ee085f0ed044d0a5d5fac777418"
+      url "https://github.com/uhvesta/rewind/releases/download/v0.1.6/rewind-v0.1.6-linux_arm64.tar.gz"
+      sha256 "eabb941e07a60269e4978f74949d3fdad31df974c73630bc60de807547c513a0"
     end
 
     on_intel do
-      url "https://github.com/uhvesta/rewind/releases/download/v0.1.5/rewind-v0.1.5-linux_amd64.tar.gz"
-      sha256 "94843fd273c390eceaee788ad1513cc15051e204a8caf5ad6eaa458bbbebd353"
+      url "https://github.com/uhvesta/rewind/releases/download/v0.1.6/rewind-v0.1.6-linux_amd64.tar.gz"
+      sha256 "887c129d527ec4b2ddf4d690e600f727bf7d5b48fb5f1dea63d3d7795a57bfce"
     end
   end
 
