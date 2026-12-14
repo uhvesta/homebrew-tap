@@ -19,14 +19,71 @@ brew upgrade uhvesta/tap/uh
 
 ## Knowledge Base
 
-[`kb`](https://github.com/uhvesta/knowledge-base) is a structured markdown knowledge base with statuses, links and history, and `kb serve` opens it in the browser. The desktop app is a cask, on macOS.
+[Knowledge Base](https://github.com/uhvesta/knowledge-base) keeps notes as structured markdown files in a git repository, with a status on each note, links between notes, a parent tree and full history. This tap has two parts:
+
+- **`kb`** (formula, macOS and Linux): the command line tool. It has every command, `kb serve` for the web app, and `kb skill install` for coding agents.
+- **`knowledge-base`** (cask, macOS): the desktop app, a universal build for Apple silicon and Intel.
+
+Both read the same vaults, so you can use either one or both.
+
+### Install
 
 ```sh
-brew install uhvesta/tap/kb
-brew install --cask uhvesta/tap/knowledge-base
+brew install uhvesta/tap/kb                      # the CLI and the web app
+brew install --cask uhvesta/tap/knowledge-base   # the desktop app
 ```
 
-The knowledge-base release workflow updates both after each release.
+### Upgrade
+
+```sh
+brew upgrade uhvesta/tap/kb
+brew upgrade --cask uhvesta/tap/knowledge-base
+```
+
+### Uninstall
+
+```sh
+brew uninstall uhvesta/tap/kb
+brew uninstall --cask uhvesta/tap/knowledge-base
+```
+
+Uninstalling leaves your vaults alone: they're ordinary folders of markdown files.
+
+### First steps with `kb`
+
+```sh
+mkdir ~/notes && cd ~/notes
+kb init                                   # make this folder a vault (.kb/ and a git repository)
+kb new "Sync engine design" --status active --tag sync
+kb ls
+kb serve                                  # the web app, at http://127.0.0.1:7420
+```
+
+`kb serve` prints a link with a one-time access token; open that link in your browser. It listens on this computer only. Use `--port` for another port, and `--host` to let other machines in, but anyone who can reach it and has the token can read and change the vault.
+
+Every command takes `--json` for scripts and agents, and `kb --help` lists them all.
+
+### Coding agents
+
+```sh
+kb skill install                          # every agent set up on this machine
+kb skill install --for claude             # or name them: claude, codex, antigravity, copilot
+kb skill install --project .              # into one repository instead of your home folder
+```
+
+This installs the `kb` and `kb-handoff` skills for Claude Code, Codex, Antigravity and Copilot CLI, so they can read and write notes, answer comments, and shelve and resume work. Run it again after `brew upgrade` to update the skills.
+
+### The desktop app
+
+Open **Knowledge Base** from Applications or Spotlight. It opens the vault you had open last, or asks for a folder the first time. **File > Open Vault…** (Cmd-O) switches vaults.
+
+The app is signed ad hoc, not with an Apple developer ID. The cask removes the download's quarantine mark when it installs, so it should open straight away. If macOS still says it can't check the app, or that it's damaged, run:
+
+```sh
+xattr -dr com.apple.quarantine "/Applications/Knowledge Base.app"
+```
+
+or right-click the app in Finder and choose **Open**.
 
 ## License
 
