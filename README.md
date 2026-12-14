@@ -17,6 +17,17 @@ brew install uhvesta/tap/uh
 brew upgrade uhvesta/tap/uh
 ```
 
+## Knowledge Base
+
+[`kb`](https://github.com/uhvesta/knowledge-base) is a structured markdown knowledge base with statuses, links and history, and `kb serve` opens it in the browser. The desktop app is a cask, on macOS.
+
+```sh
+brew install uhvesta/tap/kb
+brew install --cask uhvesta/tap/knowledge-base
+```
+
+The knowledge-base release workflow updates both after each release.
+
 ## License
 
 MIT
