@@ -81,7 +81,7 @@ kb install-skills --for claude            # or name them: claude, codex, antigra
 kb install-skills --project .             # the skills into one repository instead
 ```
 
-This installs a `kb` plugin for Claude Code, Copilot CLI and Antigravity, and the skills for Codex, so they can read and write notes, answer comments, and shelve and resume work. Where `claude` or `copilot` is installed, it turns the plugin on for you. Run it again after `brew upgrade` to update it. The desktop app can do the same from its palette (Cmd-Shift-P, then **Install agent skills**).
+This installs a `kb` plugin for Claude Code, Copilot CLI and Antigravity, and the skills for Codex: `kb` for notes in general, `kb-push` and `kb-pull` to move docs in and out, `kb-design-review` to review a doc and leave comments, `kb-comments` to work through comments you left, `kb-capture` for notes for the future, `kb-child` to split work off to a child session, and `kb-handoff` to shelve and resume work (it asks where the handoff goes first). Where `claude` or `copilot` is installed, it turns the plugin on for you. Run it again after `brew upgrade` to update it. The desktop app can do the same from its palette (Cmd-Shift-P, then **Install agent skills**).
 
 ### The desktop app
 
