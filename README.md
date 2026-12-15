@@ -21,7 +21,7 @@ brew upgrade uhvesta/tap/uh
 
 [Knowledge Base](https://github.com/uhvesta/knowledge-base) keeps notes as structured markdown files in a git repository, with a status on each note, links between notes, a parent tree and full history. This tap has two parts:
 
-- **`kb`** (formula, macOS and Linux): the command line tool. It has every command, `kb serve` for the web app, and `kb skill install` for coding agents.
+- **`kb`** (formula, macOS and Linux): the command line tool. It has every command, `kb serve` for the web app, and `kb install-skills` for coding agents.
 - **`knowledge-base`** (cask, macOS): the desktop app, a universal build for Apple silicon and Intel.
 
 Both read the same vaults, so you can use either one or both.
@@ -61,17 +61,27 @@ kb serve                                  # the web app, at http://127.0.0.1:742
 
 `kb serve` prints a link with a one-time access token; open that link in your browser. It listens on this computer only. Use `--port` for another port, and `--host` to let other machines in, but anyone who can reach it and has the token can read and change the vault.
 
+To keep the server running after you close the terminal:
+
+```sh
+kb serve start                            # runs in the background and prints the link
+kb serve status                           # the link again, and where its log is
+kb serve stop
+```
+
+The CLI, the server and the desktop app can all be open on the same vault at once; changes made in one show in the others.
+
 Every command takes `--json` for scripts and agents, and `kb --help` lists them all.
 
 ### Coding agents
 
 ```sh
-kb skill install                          # every agent set up on this machine
-kb skill install --for claude             # or name them: claude, codex, antigravity, copilot
-kb skill install --project .              # into one repository instead of your home folder
+kb install-skills                         # every agent set up on this computer
+kb install-skills --for claude            # or name them: claude, codex, antigravity, copilot
+kb install-skills --project .             # the skills into one repository instead
 ```
 
-This installs the `kb` and `kb-handoff` skills for Claude Code, Codex, Antigravity and Copilot CLI, so they can read and write notes, answer comments, and shelve and resume work. Run it again after `brew upgrade` to update the skills.
+This installs a `kb` plugin for Claude Code, Copilot CLI and Antigravity, and the skills for Codex, so they can read and write notes, answer comments, and shelve and resume work. Where `claude` or `copilot` is installed, it turns the plugin on for you. Run it again after `brew upgrade` to update it. The desktop app can do the same from its palette (Cmd-Shift-P, then **Install agent skills**).
 
 ### The desktop app
 
