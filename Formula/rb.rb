@@ -1,32 +1,32 @@
 class Rb < Formula
   desc "Review pull requests in the editor you already use, many checkouts at once"
   homepage "https://github.com/uhvesta/knowledge-base/tree/main/crates/rb"
-  version "0.3.5"
+  version "0.3.6"
   license "Apache-2.0"
 
   depends_on "git"
 
   on_macos do
     on_arm do
-      url "https://github.com/uhvesta/knowledge-base/releases/download/v0.3.5/rb-0.3.5-aarch64-apple-darwin.tar.gz"
-      sha256 "d104f28724d6aae70743bd2f78520aa6c2ee99928e45d27ed1d727fff9a19fb9"
+      url "https://github.com/uhvesta/knowledge-base/releases/download/v0.3.6/rb-0.3.6-aarch64-apple-darwin.tar.gz"
+      sha256 "2cc3e0d15aac2db6c73ff1917962bdfea76170c21da06d680e8cd6472c2273f5"
     end
 
     on_intel do
-      url "https://github.com/uhvesta/knowledge-base/releases/download/v0.3.5/rb-0.3.5-x86_64-apple-darwin.tar.gz"
-      sha256 "efda7d23077d2da1f4064ead76d2519682fed6bd802f226e51a78c383fd64405"
+      url "https://github.com/uhvesta/knowledge-base/releases/download/v0.3.6/rb-0.3.6-x86_64-apple-darwin.tar.gz"
+      sha256 "2184a5a77d3fefdd078728ec7da0bd9fb1e7f78eefe7f4397d66af75159c791a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/uhvesta/knowledge-base/releases/download/v0.3.5/rb-0.3.5-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "224e8f97c8b5bf080ddef0fd3852cb8185401debbd4cbe2e3aacc653cfc06780"
+      url "https://github.com/uhvesta/knowledge-base/releases/download/v0.3.6/rb-0.3.6-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "e933cac04b37642bea9fec8dbf111fff9002520023ed9ec0757621ed8fcf8baf"
     end
 
     on_intel do
-      url "https://github.com/uhvesta/knowledge-base/releases/download/v0.3.5/rb-0.3.5-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "0371ffd788710308a8371f5c8388c802e08945b63b57c6e855d9d5576a44688b"
+      url "https://github.com/uhvesta/knowledge-base/releases/download/v0.3.6/rb-0.3.6-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "5eb2d80cf572a3dd421743fd0a5b838fdfa9f653aec064e8192c58bb4574ee77"
     end
   end
 
