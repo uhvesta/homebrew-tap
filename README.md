@@ -95,6 +95,22 @@ xattr -dr com.apple.quarantine "/Applications/Knowledge Base.app"
 
 or right-click the app in Finder and choose **Open**.
 
+## review-base
+
+[review-base](https://github.com/uhvesta/knowledge-base/tree/main/crates/rb) (`rb`) checks pull requests out, many at once, and colours what they changed in VS Code's Explorer and Neovim's file tree. It works on its own, and links pull requests to Knowledge Base notes when `kb` is installed.
+
+```sh
+brew install uhvesta/tap/rb
+rb install            # the VS Code extension, the Neovim plugin and rb's MCP server, for whichever are here
+```
+
+`rb install vscode`, `rb install nvim` and `rb install mcp` do one each; `rb uninstall` takes them out. After `brew upgrade uhvesta/tap/rb`, run `rb install` again so the editors match. Then:
+
+```sh
+rb pr 12              # check pull request 12 out and print its folder
+rb ls                 # your reviews
+```
+
 ## License
 
 MIT
