@@ -1,25 +1,25 @@
 class Uh < Formula
   desc "Semantic code review tool with execution-order DAG and inline type-diff inlays"
   homepage "https://uh.uhvesta.com/"
-  version "0.1.11"
+  version "0.1.12"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/uhvesta/uh/releases/download/v0.1.11/uh-v0.1.11-darwin_arm64.tar.gz"
-      sha256 "b8f2528fe0ee722d0649f16f7ee351cb09c5eb8eb4eaec8e1f7654be0b6f6f1f"
+      url "https://github.com/uhvesta/uh/releases/download/v0.1.12/uh-v0.1.12-darwin_arm64.tar.gz"
+      sha256 "e742cc2b936ae554588b57b0d793fdf739f013b41d68e1d0e9819649a7c733ff"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/uhvesta/uh/releases/download/v0.1.11/uh-v0.1.11-linux_arm64.tar.gz"
-      sha256 "ff8503f543436072bbd70a8760181c3a9c252aa2f3df238f3fd91e08491fb8a8"
+      url "https://github.com/uhvesta/uh/releases/download/v0.1.12/uh-v0.1.12-linux_arm64.tar.gz"
+      sha256 "1e9e6ec5cf9027ce34b904ff1f8210e776e5b0cb177d44967013a316b887c17a"
     end
 
     on_intel do
-      url "https://github.com/uhvesta/uh/releases/download/v0.1.11/uh-v0.1.11-linux_amd64.tar.gz"
-      sha256 "8635608937ff7a7426f58f123d804d706ca9c9183f23897c467106f36cc7836e"
+      url "https://github.com/uhvesta/uh/releases/download/v0.1.12/uh-v0.1.12-linux_amd64.tar.gz"
+      sha256 "9ae58f275d3dbc68b71e6fbd5c5e9ec935bf9c657f230d68974a5873f23ac5c2"
     end
   end
 
