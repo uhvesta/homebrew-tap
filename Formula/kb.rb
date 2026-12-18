@@ -1,30 +1,30 @@
 class Kb < Formula
   desc "Structured markdown knowledge base with statuses, links, history and a web UI"
   homepage "https://github.com/uhvesta/knowledge-base"
-  version "0.3.21"
+  version "0.3.23"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/uhvesta/knowledge-base/releases/download/v0.3.21/kb-0.3.21-aarch64-apple-darwin.tar.gz"
-      sha256 "cc26cad941bf2cc03895acd82766a3ce75d7a681ed2eca797ed596d161a5c521"
+      url "https://github.com/uhvesta/knowledge-base/releases/download/v0.3.23/kb-0.3.23-aarch64-apple-darwin.tar.gz"
+      sha256 "38688796c9319cfb64b5b2272a0a6dea648cee8283fdf1099e4df719992fd4e2"
     end
 
     on_intel do
-      url "https://github.com/uhvesta/knowledge-base/releases/download/v0.3.21/kb-0.3.21-x86_64-apple-darwin.tar.gz"
-      sha256 "9f40b7cb8e4da397283a1eb7f622d55b0ebcb90ec90134cc9e4bee7c716e4894"
+      url "https://github.com/uhvesta/knowledge-base/releases/download/v0.3.23/kb-0.3.23-x86_64-apple-darwin.tar.gz"
+      sha256 "a6fe11265ae87725f7bf8dad5b309f370ec3dfec6680ed1c496522f02a5bc90e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/uhvesta/knowledge-base/releases/download/v0.3.21/kb-0.3.21-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "eafbe1d502a80b82b19d710519b7b90953068f3926f34fa507aa55ec2617165e"
+      url "https://github.com/uhvesta/knowledge-base/releases/download/v0.3.23/kb-0.3.23-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "fe89b5f1d814a4e278343b6869246f562e4032f54bef341e0e5f842410f7b2be"
     end
 
     on_intel do
-      url "https://github.com/uhvesta/knowledge-base/releases/download/v0.3.21/kb-0.3.21-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "a7e3df26b16248c0664b7b21ca6eb95aa0d7cd48f176152bbff9d588444cbbbc"
+      url "https://github.com/uhvesta/knowledge-base/releases/download/v0.3.23/kb-0.3.23-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b20cfbf96e39a49d7a7823534187ca4c18d66c43d8d00428688b1dd64f3223e2"
     end
   end
 
