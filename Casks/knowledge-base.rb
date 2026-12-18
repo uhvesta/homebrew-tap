@@ -1,6 +1,6 @@
 cask "knowledge-base" do
-  version "0.3.19"
-  sha256 "5e4ce7f7b974945413fa8d11cf77720ca9775dfc1a7c50dcb232b8dc71ace476"
+  version "0.3.20"
+  sha256 "3c0a852e713b18b4dfd80ef935ef7a6887d81af7a3e9928d4e4e3da0709c15b2"
 
   url "https://github.com/uhvesta/knowledge-base/releases/download/v#{version}/Knowledge-Base-#{version}-macos.zip"
   name "Knowledge Base"
