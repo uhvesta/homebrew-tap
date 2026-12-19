@@ -111,6 +111,18 @@ rb pr 12              # check pull request 12 out and print its folder
 rb ls                 # your reviews
 ```
 
+## Workbase
+
+[Workbase](https://github.com/uhvesta/knowledge-base/blob/main/docs/workbase.md) puts Knowledge Base's notes and rb's reviews in one window, with GitHub Copilot beside them. It's a cask for macOS, a universal build:
+
+```sh
+brew install --cask uhvesta/tap/workbase
+npm install -g @github/copilot && copilot login   # its agent, once
+brew install uhvesta/tap/rb                        # its reviews
+```
+
+`brew upgrade --cask uhvesta/tap/workbase` upgrades it, and `brew uninstall --cask uhvesta/tap/workbase` takes it out.
+
 ## License
 
 MIT
