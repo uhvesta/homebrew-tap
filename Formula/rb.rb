@@ -1,32 +1,32 @@
 class Rb < Formula
   desc "Review pull requests in the editor you already use, many checkouts at once"
   homepage "https://github.com/uhvesta/knowledge-base/tree/main/crates/rb"
-  version "0.3.40"
+  version "0.3.41"
   license "Apache-2.0"
 
   depends_on "git"
 
   on_macos do
     on_arm do
-      url "https://github.com/uhvesta/knowledge-base/releases/download/v0.3.40/rb-0.3.40-aarch64-apple-darwin.tar.gz"
-      sha256 "e4bb80b5e62261ae959f7afd1377ffa7295866dd156b19484bbcd01ff3f39739"
+      url "https://github.com/uhvesta/knowledge-base/releases/download/v0.3.41/rb-0.3.41-aarch64-apple-darwin.tar.gz"
+      sha256 "0d347e171f30e777cf86df3c3344ad876a4fb49568c6220525426ed362310967"
     end
 
     on_intel do
-      url "https://github.com/uhvesta/knowledge-base/releases/download/v0.3.40/rb-0.3.40-x86_64-apple-darwin.tar.gz"
-      sha256 "60a679e2e826f0e71cd5f7cbb18455553846e3e3691a67c132df50c3f67f100f"
+      url "https://github.com/uhvesta/knowledge-base/releases/download/v0.3.41/rb-0.3.41-x86_64-apple-darwin.tar.gz"
+      sha256 "ea4a91ebfc45df45ee6564ba82368ad55d1136478862334c9eb243f5d385afe1"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/uhvesta/knowledge-base/releases/download/v0.3.40/rb-0.3.40-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5c61518560c2a9710fdd13bc1d15a18506539e121e792cdcba686d2a17547950"
+      url "https://github.com/uhvesta/knowledge-base/releases/download/v0.3.41/rb-0.3.41-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7ac761b5314939ed5c31fa7c6f9dfc53e331cb923277f613665bfdf07c1af383"
     end
 
     on_intel do
-      url "https://github.com/uhvesta/knowledge-base/releases/download/v0.3.40/rb-0.3.40-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4a139cff38c95cc93e15e6b0c0c6a2195f9cc2c950c19660b3e95f656582a671"
+      url "https://github.com/uhvesta/knowledge-base/releases/download/v0.3.41/rb-0.3.41-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b61f4aa76e42047c013c7b29e2579e0a6baea1b201f9be198f50a70eab29e69f"
     end
   end
 
