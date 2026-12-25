@@ -111,6 +111,18 @@ rb pr 12              # check pull request 12 out and print its folder
 rb ls                 # your reviews
 ```
 
+## pointer
+
+[pointer](https://github.com/uhvesta/pointer) suggests your next edit in VS Code and Neovim, with the model you choose.
+
+```sh
+brew install uhvesta/tap/pointer
+pointerd --install            # sets up VS Code and Neovim, whichever are here
+pointerd --install copilot    # only to use GitHub Copilot as the model; needs Node.js
+```
+
+After `brew upgrade uhvesta/tap/pointer`, run `pointerd --install` again so the editors match. `pointerd --uninstall` takes it all out.
+
 ## License
 
 MIT
