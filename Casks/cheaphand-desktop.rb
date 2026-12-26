@@ -1,6 +1,6 @@
 cask "cheaphand-desktop" do
-  version "0.2.294"
-  sha256 "20ce2efa02919da528e9099775d6704947487faecad7d335145b99b33c768aab"
+  version "0.2.297"
+  sha256 "b3b01578ea964eb0027a783e64991dcc64b6e301182d76e79d91e9c54eb3f8ef"
 
   url "https://github.com/uhvesta/CheapHand/releases/download/v#{version}/cheaphand-desktop-#{version}-macos.zip"
   name "cheaphand"
