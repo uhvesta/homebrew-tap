@@ -123,6 +123,31 @@ pointerd --install copilot    # only to use GitHub Copilot as the model; needs N
 
 After `brew upgrade uhvesta/tap/pointer`, run `pointerd --install` again so the editors match. `pointerd --uninstall` takes it all out.
 
+## cheaphand
+
+[cheaphand](https://github.com/uhvesta/CheapHand) is a lean coding agent on GitHub's Copilot SDK. This tap has two parts:
+
+- **`cheaphand`** (formula, macOS and Linux): the program for the terminal, with the server that every window uses.
+- **`cheaphand-desktop`** (cask, macOS): the desktop app, for Apple silicon and Intel. It brings a `cheaphand` program of its own, so it works without the formula.
+
+```sh
+brew install uhvesta/tap/cheaphand                  # the terminal
+brew install --cask uhvesta/tap/cheaphand-desktop   # the desktop app
+```
+
+The first start offers to fetch the Copilot runtime (about 250 MB) into `~/.cheaphand`. cheaphand uses the GitHub sign-in that is on this computer, such as that of `gh`, and the account needs Copilot. Without one, `cheaphand login` signs you in with a code.
+
+```sh
+brew upgrade uhvesta/tap/cheaphand && cheaphand setup
+brew upgrade --cask uhvesta/tap/cheaphand-desktop
+```
+
+The app is signed ad hoc, not with an Apple developer ID. The cask removes the download's quarantine mark when it installs, so it should open straight away. If macOS still says it can't check the app, or that it's damaged, run:
+
+```sh
+xattr -dr com.apple.quarantine /Applications/cheaphand.app
+```
+
 ## License
 
 MIT
