@@ -1,30 +1,30 @@
 class Cheaphand < Formula
   desc "Lean coding agent for the terminal, on GitHub's Copilot SDK"
   homepage "https://github.com/uhvesta/CheapHand"
-  version "0.2.23"
+  version "0.2.24"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/uhvesta/CheapHand/releases/download/v0.2.23/cheaphand-0.2.23-macos_arm64.tar.gz"
-      sha256 "faf9cc61a7e3e95f10b9cfa3fe3953ef4d978201852914e125a205a78dfab986"
+      url "https://github.com/uhvesta/CheapHand/releases/download/v0.2.24/cheaphand-0.2.24-macos_arm64.tar.gz"
+      sha256 "c0fe77db47c11dee13a0a1af29f4d20b4c9dcd05110d3bf59a647ed28751b46b"
     end
 
     on_intel do
-      url "https://github.com/uhvesta/CheapHand/releases/download/v0.2.23/cheaphand-0.2.23-macos_x86_64.tar.gz"
-      sha256 "5fc9f8726da320b67df9e24f674f0249a5af0528e60d612d8ab23790cf0ad53c"
+      url "https://github.com/uhvesta/CheapHand/releases/download/v0.2.24/cheaphand-0.2.24-macos_x86_64.tar.gz"
+      sha256 "44c79f769fc8110b21da8fce5a47dba8835199105fdb29e652f1138f8c1a9eb8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/uhvesta/CheapHand/releases/download/v0.2.23/cheaphand-0.2.23-linux_arm64.tar.gz"
-      sha256 "4c81fd38ee56374244bea3ce4849a31825d10b94ae841d0b8dc4d6edf63b4335"
+      url "https://github.com/uhvesta/CheapHand/releases/download/v0.2.24/cheaphand-0.2.24-linux_arm64.tar.gz"
+      sha256 "28ffa577373dc0ad0e26faddc9c86f54db31d76ce78fc4c2ad57c6bec5d77732"
     end
 
     on_intel do
-      url "https://github.com/uhvesta/CheapHand/releases/download/v0.2.23/cheaphand-0.2.23-linux_x86_64.tar.gz"
-      sha256 "99484ca3a1006dc34c8f72749d07025e8035aa3248e2c15e3739d2dfb04be130"
+      url "https://github.com/uhvesta/CheapHand/releases/download/v0.2.24/cheaphand-0.2.24-linux_x86_64.tar.gz"
+      sha256 "bcfec4babe7ff2c41243727cb4e0492d66cf97f22ed33bc2535999dec0fa6e73"
     end
   end
 
