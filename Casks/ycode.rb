@@ -1,6 +1,6 @@
 cask "ycode" do
-  version "0.1.78"
-  sha256 "a908f1d1e804de4b51dfecb0d94c47a31a52fc8c0481e49f8483bf676d15205a"
+  version "0.1.81"
+  sha256 "c6853be7d3c6399d8c2c0129afa31798d679839cb76bab3210e6e952b195c59c"
 
   url "https://github.com/uhvesta/ycode/releases/download/v#{version}/ycode-#{version}-macos_arm64.zip"
   name "ycode"
@@ -27,7 +27,8 @@ cask "ycode" do
       ycode path/to/project
     Terminals that outlive their window:
       hold help
-    Language servers aren't included. ycode uses the ones on your PATH, such as gopls,
-    rust-analyzer, pyright-langserver, typescript-language-server, jdtls and sourcekit-lsp.
+    langserve is bundled for Go, Rust, Python, Java, Bazel/Starlark, Bash, Terraform,
+    Helm, YAML, TOML, JSON and Markdown. Other languages (such as TypeScript, Swift, C
+    and Blood) use servers on your PATH.
   EOS
 end
