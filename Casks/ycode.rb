@@ -1,6 +1,6 @@
 cask "ycode" do
-  version "0.1.90"
-  sha256 "0d36b4939998c2ccb92ad21787266ca8a7dac0dff6fad27543070a5d9ca7b601"
+  version "0.1.91"
+  sha256 "81c059c5c4acb69d4cd01222cdc75a6a1c599fc9f626a4f06b12f89ce8f14ec0"
 
   url "https://github.com/uhvesta/ycode/releases/download/v#{version}/ycode-#{version}-macos_arm64.zip"
   name "ycode"
