@@ -148,6 +148,20 @@ The app is signed ad hoc, not with an Apple developer ID. The cask removes the d
 xattr -dr com.apple.quarantine /Applications/cheaphand.app
 ```
 
+## bloodcode
+
+[bloodcode](https://github.com/uhvesta/bloodcode) is cheaphand written again in [Blood](https://github.com/anomalyco/blood). It has versions of its own, and lives beside cheaphand: another command, another app and a folder of its own, `~/.bloodcode`.
+
+- **`bloodcode`** (formula, macOS 15 or later and Linux): the program for the terminal.
+- **`bloodcode-desktop`** (cask, macOS 15 or later): the desktop app, Bloodcode, for Apple silicon and Intel.
+
+```sh
+brew install uhvesta/tap/bloodcode                  # the terminal
+brew install --cask uhvesta/tap/bloodcode-desktop   # the desktop app
+```
+
+If cheaphand is there, the first start takes over its settings and its Copilot runtime. Its sessions are listed too, and going on with one makes a copy. Nothing in `~/.cheaphand` is changed.
+
 ## License
 
 MIT
