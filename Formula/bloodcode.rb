@@ -1,37 +1,38 @@
 class Bloodcode < Formula
   desc "Lean coding agent for the terminal, written in Blood"
   homepage "https://github.com/uhvesta/bloodcode"
-  version "0.1.55"
+  version "0.1.61"
   license "MIT"
 
   on_macos do
     depends_on macos: :sequoia
 
     on_arm do
-      url "https://github.com/uhvesta/bloodcode/releases/download/v0.1.55/bloodcode-0.1.55-macos_arm64.tar.gz"
-      sha256 "05371677727835b2165e2884fbc49b664bb23048c7dd38018cd7b6340500bf52"
+      url "https://github.com/uhvesta/bloodcode/releases/download/v0.1.61/bloodcode-0.1.61-macos_arm64.tar.gz"
+      sha256 "fca5780b17fe6c47ab5b4d64b755a6eb3a1250d411d4d1b0394b2350792cfbb8"
     end
 
     on_intel do
-      url "https://github.com/uhvesta/bloodcode/releases/download/v0.1.55/bloodcode-0.1.55-macos_x86_64.tar.gz"
-      sha256 "0a598b69369f09d2c3d9a29adb14a968b1faf3a9bfb4e27df73283eec6c8de79"
+      url "https://github.com/uhvesta/bloodcode/releases/download/v0.1.61/bloodcode-0.1.61-macos_x86_64.tar.gz"
+      sha256 "45dea9c9a7607fe17397c8d73d5cff024a84c6b4e9b6f0a3dfa3f7b47b144032"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/uhvesta/bloodcode/releases/download/v0.1.55/bloodcode-0.1.55-linux_arm64.tar.gz"
-      sha256 "46e9e1bbe2059b0e4734d8e89080251a105f9026274efe63373474c5e70cdac5"
+      url "https://github.com/uhvesta/bloodcode/releases/download/v0.1.61/bloodcode-0.1.61-linux_arm64.tar.gz"
+      sha256 "285f7bb3ffe92969f0e0073679001a8062477411c42b9a8fa97f79fc9ddf7156"
     end
 
     on_intel do
-      url "https://github.com/uhvesta/bloodcode/releases/download/v0.1.55/bloodcode-0.1.55-linux_x86_64.tar.gz"
-      sha256 "4575852df7f11fb36efe05d8be9152b94d48617cd202f87628dce3a559c0bc38"
+      url "https://github.com/uhvesta/bloodcode/releases/download/v0.1.61/bloodcode-0.1.61-linux_x86_64.tar.gz"
+      sha256 "6c84b2cfe6244b9e3019af2b947510a87703c3eb4e349032f68f836f68e05534"
     end
   end
 
   def install
     bin.install "bloodcode"
+    pkgshare.install "grammars"
     prefix.install "LICENSE-APACHE.txt", "LICENSES-OF-BLOOD.txt", "THIRD-PARTY-NOTICES.md"
     generate_completions_from_executable(bin/"bloodcode", "completions")
   end
