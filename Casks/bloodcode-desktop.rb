@@ -1,10 +1,10 @@
 cask "bloodcode-desktop" do
-  version "0.1.39"
-  sha256 "385cc99ed33fac04fe09bf79f088ea9d6580c2ca6527f0a03ca90b354912d47f"
+  version "0.1.45"
+  sha256 "44c50401130809d6313bd1f284f9aadfac8c5916f99f419cc94484967641db15"
 
   url "https://github.com/uhvesta/bloodcode/releases/download/v#{version}/bloodcode-desktop-#{version}-macos.zip"
   name "Bloodcode"
-  desc "Desktop app of bloodcode, the Blood version of cheaphand"
+  desc "Desktop app of the coding agent bloodcode, written in Blood"
   homepage "https://github.com/uhvesta/bloodcode"
 
   depends_on macos: :sequoia
@@ -18,7 +18,7 @@ cask "bloodcode-desktop" do
   end
 
   caveats <<~EOS
-    It keeps what it has in ~/.bloodcode, beside the Rust app's ~/.cheaphand. If you have that one,
+    It keeps what it has in ~/.bloodcode. If you have the Rust app it was ported from, cheaphand,
     the first start takes over its settings and its Copilot runtime, and changes nothing there.
     Otherwise it offers to fetch the runtime (about 250 MB).
   EOS
