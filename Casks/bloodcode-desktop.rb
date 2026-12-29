@@ -1,6 +1,6 @@
 cask "bloodcode-desktop" do
-  version "0.1.213"
-  sha256 "4f04bd3186d59425c295e70a0126b01dcb87335ed7e10a7d24dfad82b574b17f"
+  version "0.1.237"
+  sha256 "2dedfec84d8e7888bd7978a074dde2c8ddb4430ef8b1bcc2804597077e18f40a"
 
   url "https://github.com/uhvesta/bloodcode/releases/download/v#{version}/bloodcode-desktop-#{version}-macos.zip"
   name "Bloodcode"
