@@ -1,32 +1,32 @@
 class Bloodcode < Formula
   desc "Lean coding agent for the terminal, written in Blood"
   homepage "https://github.com/uhvesta/bloodcode"
-  version "0.1.379"
+  version "0.1.380"
   license "MIT"
 
   on_macos do
     depends_on macos: :sequoia
 
     on_arm do
-      url "https://github.com/uhvesta/bloodcode/releases/download/v0.1.379/bloodcode-0.1.379-macos_arm64.tar.gz"
-      sha256 "4fd1ec4da6544ccdbcee0632dfb3740d0993c0fe7c00461d77f7d980adc5dd7f"
+      url "https://github.com/uhvesta/bloodcode/releases/download/v0.1.380/bloodcode-0.1.380-macos_arm64.tar.gz"
+      sha256 "6ff387c832c84165f12f513fa9500436a919dff3578066cdd2a6987d90c799b2"
     end
 
     on_intel do
-      url "https://github.com/uhvesta/bloodcode/releases/download/v0.1.379/bloodcode-0.1.379-macos_x86_64.tar.gz"
-      sha256 "e2b4884e761f1f5783ceea7985180d927da50ffeb07f7ef47e052afdbff2de98"
+      url "https://github.com/uhvesta/bloodcode/releases/download/v0.1.380/bloodcode-0.1.380-macos_x86_64.tar.gz"
+      sha256 "4c40129d875e5bc5d81e25c0f7d546c5b637d7c92fc28a845b258c9d9abbe3cd"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/uhvesta/bloodcode/releases/download/v0.1.379/bloodcode-0.1.379-linux_arm64.tar.gz"
-      sha256 "1a6d3b530749d6fbeb6b017a2c5f0b175721296232c375f17c21934aeeac722b"
+      url "https://github.com/uhvesta/bloodcode/releases/download/v0.1.380/bloodcode-0.1.380-linux_arm64.tar.gz"
+      sha256 "2fc53360812364c3d61a004435cfc3b3d3ba84fba606651e2d940ef53fae94e8"
     end
 
     on_intel do
-      url "https://github.com/uhvesta/bloodcode/releases/download/v0.1.379/bloodcode-0.1.379-linux_x86_64.tar.gz"
-      sha256 "5285630badd0f1f878ce0a32c11c6ba154f0ec34da3880605bae01ed469df5a7"
+      url "https://github.com/uhvesta/bloodcode/releases/download/v0.1.380/bloodcode-0.1.380-linux_x86_64.tar.gz"
+      sha256 "430261467537c2dc0102e42aa0ad02875edbb657b6479ed8aa5ee0544db351fc"
     end
   end
 
